@@ -1,0 +1,157 @@
+:root {
+    --bg-color: #121212;
+    --text-color: #ffffff;
+    --panel-bg-color: #1e1e1e;
+    --border-color: #333;
+    --button-bg-color: #4CAF50;
+    --button-hover-bg-color: #45a049;
+    --game-over-bg: rgba(0, 0, 0, 0.75);
+}
+
+body.light-mode {
+    --bg-color: #f0f0f0;
+    --text-color: #333333;
+    --panel-bg-color: #ffffff;
+    --border-color: #cccccc;
+    --button-bg-color: #007BFF;
+    --button-hover-bg-color: #0056b3;
+    --game-over-bg: rgba(255, 255, 255, 0.75);
+}
+
+body {
+    font-family: 'Segoe UI', 'Roboto', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.top-controls {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+#theme-button {
+    background: none;
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    font-size: 1.5rem;
+    cursor: pointer;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+#theme-button:hover {
+    transform: scale(1.1);
+    background-color: var(--panel-bg-color);
+}
+
+.game-container {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.game-board {
+    position: relative;
+}
+
+#tetris {
+    border: 2px solid var(--border-color);
+    background-color: var(--bg-color);
+}
+
+#game-over {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: var(--game-over-bg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-color);
+}
+
+#game-over h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.sidebar {
+    width: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 15px;
+}
+
+.sidebar h1 {
+    font-size: 2.5rem;
+    letter-spacing: 0.3rem;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.info-box {
+    background-color: var(--panel-bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 10px;
+    width: 100%;
+}
+
+.info-box h2 {
+    font-size: 1rem;
+    margin: 0 0 5px;
+    text-transform: uppercase;
+    color: #888;
+}
+
+.info-box p {
+    font-size: 1.8rem;
+    margin: 0;
+    font-weight: bold;
+}
+
+#next {
+    background-color: var(--bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+}
+
+#start-button, #restart-button {
+    padding: 15px 20px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #fff;
+    background-color: var(--button-bg-color);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    text-transform: uppercase;
+    width: 100%;
+    transition: background-color 0.3s;
+}
+
+#start-button:hover, #restart-button:hover {
+    background-color: var(--button-hover-bg-color);
+}
